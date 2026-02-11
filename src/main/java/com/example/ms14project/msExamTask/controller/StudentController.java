@@ -29,7 +29,6 @@ public class StudentController {
     @ResponseStatus(CREATED)
     public void addStudent(@RequestBody StudentDto studentDto){
         studentService.addStudent(studentDto);
-        System.out.println(studentDto);
     }
 
     @PutMapping("/{id}")
