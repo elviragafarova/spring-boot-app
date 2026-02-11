@@ -1,8 +1,6 @@
 package com.example.ms14project.msExamTask.service;
 
 import com.example.ms14project.msExamTask.StudentDto.StudentDto;
-import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.ArrayList;
 import java.util.List;
@@ -10,8 +8,8 @@ import java.util.List;
 @Service
 public class StudentService {
 
-    public List<StudentDto> studentDtoList = new ArrayList<>();
-
+    private List<StudentDto> studentDtoList = new ArrayList<>();
+git
     public List<StudentDto> getAllStudents(){
         StudentDto studentDto = new StudentDto(123, "elvish", 21L, "elviraqafarova@gmail.com");
         StudentDto studentDto2 = new StudentDto(124, "aytac", 21L, "aytachuseynzade@gmail.com");
@@ -30,8 +28,6 @@ public class StudentService {
 
     public void updateStudent(Integer id, StudentDto studentDto){
         var student = studentDtoList.get(id);
-        System.out.println(student);
-        System.out.println(studentDto);
         student.setName(studentDto.getName());
         student.setAge(studentDto.getAge());
     }
